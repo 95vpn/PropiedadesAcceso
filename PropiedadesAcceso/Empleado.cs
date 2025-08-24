@@ -42,11 +42,23 @@ namespace PropiedadesAcceso
         }
 
         // Creacion de propiedad
+
+        /*
         public double Salario
         {
             get { return this.salario; }
 
             set { this.salario = EvaluaSalario(value); }
+
+        }
+
+        */
+
+        public double Salario
+        {  
+            get => this.salario; 
+            set => this.salario = EvaluaSalario(value);
+        }
 
         private double salario;
         private string nombre;
